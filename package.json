@@ -30,9 +30,17 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "pack:check": "npm pack --dry-run",
-    "validate": "npm run typecheck && npm run pack:check"
+    "pack:check": "pnpm pack --dry-run",
+    "validate": "pnpm typecheck && pnpm pack:check"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
   "pi": {
     "extensions": [
       "./extensions/index.ts"

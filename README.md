@@ -74,9 +74,9 @@ Outbound sends are non-blocking, honor `AbortSignal.timeout`, and retry only tra
 No build step is needed: Pi loads the TypeScript sources directly.
 
 ```bash
-npm install
-npm run typecheck # strict tsc --noEmit
-npm run validate # typecheck + npm pack --dry-run
+pnpm install
+pnpm typecheck # strict tsc --noEmit
+pnpm validate # typecheck + pnpm pack --dry-run
 ```
 
 ## Troubleshooting
