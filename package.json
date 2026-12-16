@@ -1,0 +1,49 @@
+{
+  "name": "pi-telegram-companion",
+  "version": "0.1.0",
+  "description": "Outbound-only Telegram alerts for Pi: notifies on run completion and waiting-for-you dialogs.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukbaak/pi-telegram-companion.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "telegram",
+    "notifications",
+    "companion"
+  ],
+  "files": [
+    "extensions",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "pack:check": "npm pack --dry-run",
+    "validate": "npm run typecheck && npm run pack:check"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.9.0",
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2"
+  }
+}
