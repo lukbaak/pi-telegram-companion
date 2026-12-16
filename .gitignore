@@ -1,7 +1,6 @@
-node_modules
-.DS_Store
-.env
-.env.*
-*.tgz
-.pi/
+# Node.js
+/node_modules/
+
+# Miscellaneous
+.agents/
 .tmp/
