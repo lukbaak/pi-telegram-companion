@@ -1,4 +1,4 @@
-# pi-telegram-companion
+# AGENTS.md
 
 - Do not write comments or docstrings in code files (`//`, `/* */`, `/** */`). Name modules, classes, functions, methods, and variables so their meaning and intent are clear without explanation; prefer a longer, descriptive name over a short, ambiguous one.
 - Put only important design decisions, trade-offs, and other context that naming cannot express in `doc/development.md`, stating the choice and its reason; do not document behavior observable from reading the code or purely preferential choices.
